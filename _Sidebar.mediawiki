@@ -1,3 +1,4 @@
 = [https://github.com/janitress/GBZ-Optimizing/wiki Setup Optimizing] =
 == [https://github.com/janitress/GBZ-Optimizing/wiki/Overlocking Overclocking] ==
-
+* [https://github.com/janitress/GBZ-Optimizing/wiki/Overlocking#Advance_Overclock_Pi_Zero Pi Zero]
+* Compute Module 3 Lite
