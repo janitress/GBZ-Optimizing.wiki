@@ -1,0 +1,3 @@
+= [https://github.com/janitress/GBZ-Optimizing/wiki Setup Optimizing] =
+== [https://github.com/janitress/GBZ-Optimizing/wiki/Overlocking Overclocking] ==
+
