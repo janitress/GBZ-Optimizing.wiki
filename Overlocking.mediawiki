@@ -1,0 +1,46 @@
+All Raspberry Pi models can be manually overclocked by editing <code>/boot/config.txt</code> and rebooting. 
+Keeping your Pi cool is key when overclocking. Make sure to add a decent heatsink (plus an additional over temperature fan).
+
+== Disclaimer ==
+
+Whilst there are overclock settings which are considered "supported" by the Raspberry Pi Foundation, not every Pi will be able to reach all supplied overclock settings, and overclocking always runs the risk of shortening the lifespan of your Pi.<br>
+'''Use the following steps at your own risk!'''
+
+== Manual Overclocking ==
+
+There are two ways to overclock, either the Pi Foundation's raspi-config tool, or by manually editing <code>/boot/config.txt</code>.
+
+After making any changes, reboot to apply the new settings.
+
+=== Default Settings ===
+
+The default settings for each model Pi are:
+
+         ARM   Core    GPU   RAM
+ Pi 1    700    250    250   400
+ Pi 2    900    250    250   400
+ Pi 3   1200    400    300   450
+ Zero   1000    400    300   450
+
+=== Basic overclock (Pi Zero) ===
+
+ arm_freq=1000
+ gpu_freq=500
+ core_freq=500
+ sdram_freq=500
+ sdram_schmoo=0x02000020
+ over_voltage=2
+ sdram_over_voltage=2
+
+=== Advance Overclock (Pi Zero) ===
+
+ arm_freq=1050
+ gpu_freq=500
+ core_freq=500
+ sdram_freq=500
+ sdram_schmoo=0x02000020
+ over_voltage=2
+ sdram_over_voltage=2
+
+== Further Reading ==
+[https://github.com/RetroPie/RetroPie-Setup/wiki/Overclocking RetroPie-Setup/wiki/Overclocking]
