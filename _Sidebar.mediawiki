@@ -2,3 +2,6 @@
 == [https://github.com/janitress/GBZ-Optimizing/wiki/Overlocking Overclocking] ==
 * [https://github.com/janitress/GBZ-Optimizing/wiki/Overlocking#Advance_Overclock_Pi_Zero Pi Zero]
 * Compute Module 3 Lite
+== [https://github.com/janitress/GBZ-Optimizing/wiki/Reduce-RAM-CPU-usage Reduce RAM/CPU usage] ==
+* [https://github.com/janitress/GBZ-Optimizing/wiki/Reduce-RAM-CPU-usage#remove-samba-shares Remove Samba Shares]
+* [https://github.com/janitress/GBZ-Optimizing/wiki/Reduce-RAM-CPU-usage#remove-usb-rom-service Remove USB-Rom-Service]
