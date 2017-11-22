@@ -1,5 +1,3 @@
-= Reduce RAM/CPU usage =
-
 There are a couple of processes which decrease the Pi's performance noticeably. It's a good idea to turn off unneeded services. The following list is just by far not complete. And you need to decide for yourself, whether or not you want to exclude one of the following steps.
 
 == Remove Samba Shares ==
