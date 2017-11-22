@@ -1,0 +1,27 @@
+= Reduce RAM/CPU usage =
+
+There are a couple of processes which decrease the Pi's performance noticeably. It's a good idea to turn off unneeded services. The following list is just by far not complete. And you need to decide for yourself, whether or not you want to exclude one of the following steps.
+
+== Remove Samba Shares ==
+
+There are a couple of ways to transfer Roms over network. One of which is the Samba Share service, which is activated by default. This service slows down the Pi's booting process quite a bit. Since one can still use the Pi's IP address to transfer data, the Samba Service can be readily removed.
+
+Launch the RetroPie Setup Script via:
+ sudo ~/RetroPie-Setup/retropie_setup.sh
+
+ Choose C : Configuration / tools
+ Choose 828 : Samba
+ Choose 2 : Remove Samba Shares
+ Choose 5 : Remove Samba
+
+
+== Remove USB-Rom-Service ==
+
+Another way of transferring Roms to the Pi is via the USB-Rom-Service. If not used this can also get deactivated.
+
+Launch the RetroPie Setup Script via:
+ sudo ~/RetroPie-Setup/retropie_setup.sh
+
+ Choose C : Configuration / tools
+ Choose 835 : usbromservice 
+ Choose 2 : disable usbromservice scripts
